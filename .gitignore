@@ -1,6 +1,8 @@
 node_modules
 geckodriver.log
 
+data/llocs
+
 web/public/app.js
 web/public/app.js.map
 web/public/app.css
